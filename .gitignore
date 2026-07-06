@@ -1,0 +1,14 @@
+# Environments and Sensitive Credentials
+.env
+
+# Ignored Scripts
+calculator.py
+
+# Python Cache Directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS Metadata
+.DS_Store
